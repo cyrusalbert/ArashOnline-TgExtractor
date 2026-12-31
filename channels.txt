@@ -8,3 +8,4 @@
 # some_public_channel
 # another_channel
 t.me/persianvpnhub
+t.me/TheFreeConfigs
